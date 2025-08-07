@@ -11,7 +11,7 @@ document.getElementById("moodForm").addEventListener("submit", function (e) {
   
     switch (goal) {
       case "Calm and relaxed":
-        suggestion = "🧘 <strong>Chamomile or lavender gummies</strong> are a soft hug for your senses.";
+        suggestion = "🧘 <strong>Ashwagandha gummies</strong> are a soft hug for your senses.";
         moodEmoji = "🧘‍♀️";
         break;
       case "Energized and awake":
@@ -19,11 +19,11 @@ document.getElementById("moodForm").addEventListener("submit", function (e) {
         moodEmoji = "⚡";
         break;
       case "Focused and alert":
-        suggestion = "🎯 <strong>Matcha gummies</strong> help you stay sharp and focused.";
+        suggestion = "🎯 <strong>Green Tea gummies</strong> help you stay sharp and focused.";
         moodEmoji = "🎯";
         break;
       case "Happy and uplifted":
-        suggestion = "😊 <strong>Berry adaptogen gummies</strong> will brighten your mood!";
+        suggestion = "😊 <strong>Vannila and banana flavoured gummies</strong> will brighten your mood!";
         moodEmoji = "😊";
         break;
       default:
@@ -35,4 +35,5 @@ document.getElementById("moodForm").addEventListener("submit", function (e) {
     emoji.innerText = moodEmoji;
     suggestionCard.classList.remove("hidden");
   });
+
   
