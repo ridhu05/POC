@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gummy Mood Suggestion</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>🍬 Mood-Based Gummy Suggestion</h1>
+      <form id="moodForm">
+        <div class="form-group">
+          <label>How do you feel right now?</label>
+          <select id="mood" required>
+            <option value="">Select</option>
+            <option value="Happy and content">Happy and content</option>
+            <option value="Stressed or anxious">Stressed or anxious</option>
+            <option value="Tired">Tired</option>
+            <option value="Focused">Focused</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Energy level (1–5):</label>
+          <input type="number" id="energy" min="1" max="5" required />
+        </div>
+
+        <div class="form-group">
+          <label>Concentration level (1–5):</label>
+          <input type="number" id="focus" min="1" max="5" required />
+        </div>
+
+        <div class="form-group">
+          <label>What do you want to feel more of?</label>
+          <select id="goal" required>
+            <option value="">Select</option>
+            <option value="Calm and relaxed">Calm and relaxed</option>
+            <option value="Energized and awake">Energized and awake</option>
+            <option value="Focused and alert">Focused and alert</option>
+            <option value="Happy and uplifted">Happy and uplifted</option>
+          </select>
+        </div>
+
+        <button type="submit">Show My Gummy Suggestion 🍭</button>
+      </form>
+    </div>
+
+    <div class="suggestion-card hidden" id="suggestion">
+        <div class="emoji" id="emoji">🍬</div>
+        <h2>Your Gummy Suggestion</h2>
+        <p id="suggestionText"></p>
+      </div>
+      
+
+
+  <script src="script.js"></script>
+</body>
+</html>
